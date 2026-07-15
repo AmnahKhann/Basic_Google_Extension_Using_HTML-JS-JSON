@@ -1,0 +1,1 @@
+console.log("Successfully launched the extension");

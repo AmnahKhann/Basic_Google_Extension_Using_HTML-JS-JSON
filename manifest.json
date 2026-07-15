@@ -1,0 +1,14 @@
+{
+    "manifest_version": 3,
+    "name": "My very cool extension",
+    "version": "1.0",
+    "description": "CHAAAA!",
+    "permission": ["activeTab"],
+    "action": {
+        "default_popup": "popup.html"
+    },
+    "content_scripts": [{
+        "matches": ["<all_urls>"],
+        "js": ["content.js"]
+    }]
+}
